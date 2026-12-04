@@ -1,0 +1,584 @@
+﻿id_cita,fecha_cita,hora_inicio,hora_fin,estado_cita,id_paciente,telefono,nombre_profesional,nombre_tratamiento,tipo_de_cita,observaciones
+578,2026-11-23 00:00:00,16:30:00,19:00:00,sin confirmar,152,637876522,dra. cristina moreno,REVISIÓN,-,-
+577,2026-11-10 00:00:00,16:15:00,17:30:00,sin confirmar,112,692168577,dra. cristina moreno,REVISIÓN,-,-
+576,2026-11-10 00:00:00,16:00:00,12:45:00,sin confirmar,153,692721793,dra. cristina moreno,REVISIÓN,-,-
+575,2026-11-10 00:00:00,11:10:00,09:30:00,sin confirmar,163,634823400,dra. cristina moreno,REVISIÓN,-,-
+574,2026-11-09 00:00:00,19:00:00,12:45:00,sin confirmar,110,658911179,dra. cristina moreno,"REVISIÓN, HIGIENE DENTAL",-,-
+573,2026-11-09 00:00:00,18:30:00,12:30:00,sin confirmar,110,658911179,alicia gonzález moreno,HIGIENE DENTAL,-,-
+572,2026-11-09 00:00:00,18:00:00,16:15:00,sin confirmar,27,649151125,alicia gonzález moreno,-,REVISIÓN,-
+571,2026-11-09 00:00:00,16:30:00,16:15:00,sin confirmar,129,609777003,dra. cristina moreno,-,REVISIÓN,-
+570,2026-11-06 00:00:00,12:00:00,19:00:00,sin confirmar,114,607407832,dra. cristina moreno,-,REVISIÓN,rev ret
+569,2026-11-03 00:00:00,15:30:00,18:45:00,sin confirmar,158,647111827,alicia gonzález moreno,HIGIENE DENTAL,-,-
+568,2026-10-20 00:00:00,12:00:00,18:15:00,sin confirmar,158,647111827,dra. cristina moreno,REVISIÓN,-,-
+567,2026-10-13 00:00:00,16:00:00,18:00:00,sin confirmar,60,609642197,dra. cristina moreno,-,REVISIÓN,rev ret
+566,2026-10-06 00:00:00,18:15:00,17:30:00,sin confirmar,46,669582870,dra. cristina moreno,-,-,-
+565,2026-10-06 00:00:00,18:00:00,18:45:00,sin confirmar,128,646207118,dra. cristina moreno,-,REVISIÓN,REV RET
+564,2026-10-06 00:00:00,16:30:00,16:30:00,sin confirmar,82,607407833,dra. cristina moreno,-,REVISIÓN,rev ret y carillas
+563,2026-10-05 00:00:00,18:30:00,12:00:00,sin confirmar,117,681165752,dra. cristina moreno,-,-,rev ret
+562,2026-10-05 00:00:00,17:00:00,16:59:00,sin confirmar,35,51461046,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,-,-
+561,2026-10-05 00:00:00,12:30:00,16:45:00,sin confirmar,111,601273410,dra. cristina moreno,-,REVISIÓN,rev ret y valorar hacer ret fija abajo
+560,2026-10-02 00:00:00,09:00:00,16:30:00,sin confirmar,111,601273410,alicia gonzález moreno,-,HIGIENE,-
+559,2026-09-28 00:00:00,12:30:00,18:00:00,sin confirmar,63,609127439,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,-,-
+558,2026-09-28 00:00:00,12:00:00,19:30:00,sin confirmar,32,600950847,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+557,2026-09-21 00:00:00,16:00:00,17:30:00,sin confirmar,18,610458803,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+556,2026-09-14 00:00:00,16:00:00,18:45:00,sin confirmar,36,649573743,dra. cristina moreno,-,-,-
+555,2026-09-08 00:00:00,18:30:00,18:30:00,sin confirmar,9,625461704,dra. cristina moreno,-,-,-
+554,2026-09-07 00:00:00,18:15:00,18:00:00,sin confirmar,19,679752879,dra. cristina moreno,-,-,-
+553,2026-09-07 00:00:00,18:00:00,17:15:00,sin confirmar,67,689050268,dra. cristina moreno,-,-,-
+552,2026-09-07 00:00:00,17:30:00,16:30:00,sin confirmar,52,676150659,dra. cristina moreno,-,-,-
+551,2026-09-07 00:00:00,17:00:00,11:45:00,sin confirmar,125,69967999,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+550,2026-09-04 00:00:00,11:30:00,11:15:00,sin confirmar,125,69967999,dra. cristina moreno,-,REVISIÓN,-
+549,2026-08-10 00:00:00,18:30:00,18:00:00,sin confirmar,61,626091681,dra. cristina moreno,REVISIÓN,-,-
+548,2026-08-10 00:00:00,16:00:00,16:15:00,sin confirmar,130,679770329,dra. cristina moreno,-,-,rev OM
+547,2026-08-04 00:00:00,12:00:00,10:30:00,sin confirmar,41,680876601,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,-
+546,2026-08-03 00:00:00,11:30:00,19:45:00,sin confirmar,21,669340896,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,revi metalicos
+545,2026-07-07 00:00:00,17:00:00,19:00:00,sin confirmar,50,651738221,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+544,2026-07-06 00:00:00,16:30:00,16:00:00,sin confirmar,104,696793806,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+543,2026-06-29 00:00:00,17:30:00,19:00:00,sin confirmar,31,651663790,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,-
+542,2026-06-29 00:00:00,16:45:00,17:00:00,sin confirmar,28,617387518,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+541,2026-06-26 00:00:00,10:00:00,12:30:00,sin confirmar,26,699291158,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,colcoar nuevos alineadores*** mirar que lleguen antes de confirmarle la cita a ella
+540,2026-06-23 00:00:00,16:30:00,12:00:00,sin confirmar,33,629608351,dra. cristina moreno,-,-,-
+539,2026-06-23 00:00:00,16:00:00,14:00:00,sin confirmar,26,699291158,alicia gonzález moreno,ORTODONCIA CON ALINEADORES FULL,-,retirar todos los ataches
+538,2026-06-23 00:00:00,11:00:00,19:00:00,sin confirmar,34,620751543,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+537,2026-06-22 00:00:00,19:15:00,18:30:00,sin confirmar,10,667462548,dra. cristina moreno,-,REVISIÓN,revi
+536,2026-06-22 00:00:00,19:00:00,20:00:00,sin confirmar,108,649355436,dra. cristina moreno,-,REVISIÓN,-
+535,2026-06-22 00:00:00,18:30:00,12:15:00,sin confirmar,159,687936581,dra. cristina moreno,REVISIÓN,-,rev ret
+534,2026-06-22 00:00:00,18:00:00,11:30:00,sin confirmar,38,652034661,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,Revisión invisa
+533,2026-06-22 00:00:00,17:00:00,19:30:00,sin confirmar,151,645809800,dra. cristina moreno,-,-,"le hicimos una exo temporal, ver si ha recambiado alguna mas"
+532,2026-06-22 00:00:00,16:30:00,19:00:00,sin confirmar,11,645809800,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+531,2026-06-22 00:00:00,16:15:00,18:15:00,sin confirmar,141,696837806,dra. cristina moreno,REVISIÓN,-,REV BLANQ
+530,2026-06-15 00:00:00,16:30:00,18:00:00,sin confirmar,175,650 18 91 26,dra. cristina moreno,-,REVISIÓN,"Revi general. Llama ella para coger cita, solo puede venir por la tarde"
+529,2026-06-15 00:00:00,16:00:00,17:00:00,sin confirmar,69,656819989,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+528,2026-06-05 00:00:00,11:00:00,16:30:00,sin confirmar,75,693652758,dra. cristina moreno,REVISIÓN,-,-
+527,2026-06-04 00:00:00,16:00:00,19:45:00,sin confirmar,85,605131529,dra. cristina moreno,REVISIÓN,-,-
+526,2026-06-03 00:00:00,17:30:00,19:15:00,sin confirmar,47,605131529,dra. cristina moreno,OBTURACION EN DIENTE TEMPORAL,-,-
+525,2026-06-02 00:00:00,19:00:00,18:45:00,sin confirmar,173,648012147,dra. cristina moreno,REVISIÓN,-,-
+524,2026-06-02 00:00:00,19:00:00,18:30:00,sin confirmar,173,648012147,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+523,2026-06-02 00:00:00,18:00:00,18:00:00,sin confirmar,148,601114305,dra. cristina moreno,RECONSTRUCCIÓN (46),-,-
+522,2026-06-02 00:00:00,17:45:00,17:15:00,sin confirmar,39,660538723,dra. cristina moreno,REVISIÓN,-,-
+521,2026-06-02 00:00:00,17:30:00,16:45:00,sin confirmar,44,689057608,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,REVI ALINEADORES
+520,2026-06-02 00:00:00,17:15:00,16:15:00,sin confirmar,64,627534664,dra. cristina moreno,RASPADO Y ALISADO RADICULAR UNA PIEZA,-,-
+519,2026-06-02 00:00:00,17:00:00,16:00:00,sin confirmar,64,627534664,alicia gonzález moreno,"RASPADO Y ALISADO RADICULAR UNA PIEZA, HIGIENE DENTAL",-,-
+518,2026-06-02 00:00:00,16:30:00,12:40:00,sin confirmar,140,653661907,dra. cristina moreno,"OBTURACION SIMPLE, OBTURACION SIMPLE (46)",-,-
+517,2026-06-02 00:00:00,15:00:00,11:30:00,confirmada,172,-,dra. cristina moreno,-,HIGIENE,revision e higiene amigo de Cristina
+516,2026-06-02 00:00:00,12:30:00,10:15:00,sin confirmar,177,699168866,dra. cristina moreno,"REVISIÓN, HIGIENE DENTAL",-,REV RET
+515,2026-06-01 00:00:00,19:00:00,10:00:00,sin confirmar,177,699168866,alicia gonzález moreno,HIGIENE DENTAL,-,-
+514,2026-06-01 00:00:00,18:45:00,19:30:00,sin confirmar,164,-,dra. cristina moreno,REVISIÓN,-,rev ret
+513,2026-06-01 00:00:00,18:30:00,19:00:00,sin confirmar,51,663624547,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+512,2026-06-01 00:00:00,18:15:00,18:15:00,sin confirmar,137,676883632,dra. cristina moreno,REVISIÓN,-,REV RET
+511,2026-06-01 00:00:00,18:00:00,18:00:00,sin confirmar,156,686340715,dra. cristina moreno,REVISIÓN,-,rev ret
+510,2026-06-01 00:00:00,17:30:00,17:30:00,sin confirmar,58,636986482,dra. cristina moreno,REVISIÓN,-,REV RET
+509,2026-06-01 00:00:00,17:30:00,17:15:00,sin confirmar,57,636986482,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,-,-
+508,2026-06-01 00:00:00,16:30:00,17:00:00,sin confirmar,56,636986482,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+507,2026-06-01 00:00:00,16:30:00,16:30:00,sin confirmar,115,619537299,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,rev OF
+506,2026-06-01 00:00:00,16:15:00,11:45:00,sin confirmar,139,630942372,dra. cristina moreno,REVISIÓN,-,-
+505,2026-06-01 00:00:00,16:00:00,19:30:00,confirmada,70,620431235,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+504,2026-06-01 00:00:00,11:00:00,19:00:00,sin confirmar,144,647298496,dra. cristina moreno,CARILLA DE COMPOSITE (12),OBTURACIÓN,CARILLA 12
+503,2026-05-29 00:00:00,14:15:00,18:00:00,confirmada,174,625379674,dra. cristina moreno,REVISIÓN,-,REV RET
+502,2026-05-29 00:00:00,13:15:00,17:30:00,confirmada,132,695692686,dra. cristina moreno,PRIMERA VISITA,-,-
+501,2026-05-29 00:00:00,13:00:00,17:00:00,confirmada,124,694428160,dra. cristina moreno,REVISIÓN,-,Rev ret. Hacer férula de descarga???
+500,2026-05-29 00:00:00,12:30:00,16:45:00,sin confirmar,65,628664091,dra. cristina moreno,REVISIÓN,-,-
+499,2026-05-29 00:00:00,12:00:00,16:15:00,confirmada,71,696218201,dra. cristina moreno,ORTODONCIA CON ALINEADORES- UNA ARCADA,-,-
+498,2026-05-27 00:00:00,18:30:00,12:30:00,confirmada,176,647621067,dra. cristina moreno,REVISIÓN,-,"rev ret, con algo de la retención fija despegado"
+497,2026-05-26 00:00:00,19:00:00,12:00:00,confirmada,178,615587444,dra. cristina moreno,REVISIÓN,-,-
+496,2026-05-26 00:00:00,18:30:00,11:45:00,confirmada,113,615587444,dra. cristina moreno,ORTODONCIA CON ALINEADORES LITE,-,-
+495,2026-05-26 00:00:00,18:00:00,10:30:00,finalizada,41,680876601,alicia gonzález moreno,ORTODONCIA CON ALINEADORES FULL,-,"DAR ALINEADOR N 4, 5 Y 6. SEGUIMOS CAMBIO CADA 10 DIAS
+HAY QUE HACER IPR EN ESA CITA: 14-15 DE 0.3; 11-21 DE 0.2; 33-34 DE 0.4"
+494,2026-05-26 00:00:00,17:45:00,19:15:00,confirmada,148,601114305,dra. cristina moreno,-,-,-
+493,2026-05-26 00:00:00,17:30:00,19:00:00,finalizada,144,647298496,dra. cristina moreno,OBTURACION COMPUESTA,-,-
+492,2026-05-26 00:00:00,17:00:00,18:30:00,sala de espera,140,653661907,dra. cristina moreno,OBTURACION SIMPLE (16),-,-
+491,2026-05-26 00:00:00,16:30:00,18:00:00,finalizada,63,609127439,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,rev OM
+490,2026-05-26 00:00:00,16:15:00,17:30:00,finalizada,119,646333581,dra. cristina moreno,-,-,-
+489,2026-05-26 00:00:00,15:45:00,16:59:00,sala de espera,35,51461046,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,rev OM
+488,2026-05-26 00:00:00,15:30:00,13:00:00,cancelada,142,650244976,dra. cristina moreno,"OBTURACION SIMPLE (46-45,35-37)",-,-
+487,2026-05-22 00:00:00,14:00:00,12:00:00,finalizada,31,651663790,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,firmar consentimiento
+486,2026-05-22 00:00:00,13:30:00,20:00:00,confirmada,160,-,dra. cristina moreno,-,REVISIÓN,revi
+485,2026-05-22 00:00:00,12:30:00,19:40:00,finalizada,152,637876522,alicia gonzález moreno,HIGIENE DENTAL,-,-
+484,2026-05-19 00:00:00,19:00:00,19:30:00,confirmada,32,600950847,dra. cristina moreno,-,REVISIÓN,rev metálicos
+483,2026-05-19 00:00:00,18:30:00,19:15:00,confirmada,152,637876522,dra. cristina moreno,OBTURACION COMPUESTA (26o),-,-
+482,2026-05-19 00:00:00,18:00:00,18:45:00,confirmada,148,601114305,dra. cristina moreno,-,-,TERMINAR ENDO
+481,2026-05-19 00:00:00,16:30:00,18:00:00,finalizada,66,689050268,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+480,2026-05-19 00:00:00,16:00:00,17:45:00,finalizada,67,689050268,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,Entregar el 4 y comienzo de elasticos
+479,2026-05-19 00:00:00,16:00:00,17:30:00,confirmada,136,606437989,dra. cristina moreno,-,-,"rev retracción de encía, se lo ve peor"
+478,2026-05-19 00:00:00,13:00:00,17:00:00,finalizada,28,617387518,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+477,2026-05-19 00:00:00,11:30:00,16:30:00,finalizada,71,696218201,dra. cristina moreno,ORTODONCIA CON ALINEADORES- UNA ARCADA,REVISIÓN,Ultimos alineadores. Quitar ataches y Ret ling ?????
+476,2026-05-18 00:00:00,19:15:00,13:45:00,finalizada,171,601277962,dra. cristina moreno,REVISIÓN,REVISIÓN,"Conocido de Javi, en tto de Bk en otro pais, quiere presupuesto"
+475,2026-05-18 00:00:00,19:00:00,13:30:00,finalizada,153,692721793,dra. cristina moreno,OBTURACION COMPUESTA (17),-,obt 17 y 46o
+474,2026-05-18 00:00:00,17:30:00,12:45:00,finalizada,26,699291158,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,retirada de ataches? escanear para ref + fotos
+473,2026-05-18 00:00:00,17:15:00,12:00:00,finalizada,48,606038130,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,Hacer ret ling inf?????
+472,2026-05-18 00:00:00,17:00:00,11:30:00,finalizada,33,629608351,dra. cristina moreno,-,REVISIÓN,rev of
+471,2026-05-18 00:00:00,16:45:00,17:30:00,sin confirmar,170,635108272,alicia gonzález moreno,HIGIENE DENTAL,-,-
+470,2026-05-18 00:00:00,16:30:00,17:00:00,sin confirmar,165,659745423,alicia gonzález moreno,REVISIÓN,-,-
+469,2026-05-18 00:00:00,16:30:00,18:30:00,confirmada,158,647111827,dra. cristina moreno,REVISIÓN,-,rev ret
+468,2026-05-18 00:00:00,16:15:00,18:00:00,sala de espera,163,634823400,dra. cristina moreno,REVISIÓN,HIGIENE,"Amigo Cristina, rev y limpieza. Pedir fecha nacimiento dirección y DNI******"
+467,2026-05-18 00:00:00,16:00:00,17:45:00,finalizada,121,653856219,dra. cristina moreno,OBTURACION COMPUESTA (15),-,-
+466,2026-05-18 00:00:00,15:30:00,17:00:00,finalizada,118,617881379,dra. cristina moreno,"RETENEDOR FIJO, RECONSTRUCCIÓN ESTÉTICA (22m)",-,-
+465,2026-05-12 00:00:00,19:30:00,14:00:00,finalizada,168,-,dra. cristina moreno,REVISIÓN,-,-
+464,2026-05-12 00:00:00,19:00:00,13:45:00,finalizada,153,692721793,dra. cristina moreno,OBTURACION COMPUESTA (17),REVISIÓN,-
+463,2026-05-12 00:00:00,18:45:00,13:00:00,finalizada,18,610458803,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+462,2026-05-12 00:00:00,18:30:00,12:30:00,finalizada,162,686228764,dra. cristina moreno,-,-,Rev de ret con una obt caída
+461,2026-05-12 00:00:00,18:00:00,12:00:00,finalizada,139,630942372,dra. cristina moreno,REVISIÓN,-,-
+460,2026-05-12 00:00:00,17:30:00,11:30:00,finalizada,19,679752879,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+459,2026-05-12 00:00:00,17:00:00,19:00:00,finalizada,148,601114305,dra. cristina moreno,ENDODONCIA MULTIRRADICULAR (46),-,endodoncia con Ali 46
+458,2026-05-12 00:00:00,17:00:00,18:00:00,finalizada,140,653661907,dra. cristina moreno,OBTURACION SIMPLE,OBTURACIÓN,-
+457,2026-05-12 00:00:00,16:30:00,17:30:00,no vino,155,653661907,dra. cristina moreno,REVISIÓN,-,-
+456,2026-05-12 00:00:00,16:00:00,17:15:00,finalizada,140,653661907,alicia gonzález moreno,-,HIGIENE,limpieza perio sup
+455,2026-05-12 00:00:00,13:00:00,17:00:00,finalizada,147,637597895,dra. cristina moreno,REVISIÓN,-,"Rev ret. 
+Pedir DNI, teléfono y correo"
+454,2026-05-12 00:00:00,12:30:00,16:30:00,finalizada,65,628664091,dra. cristina moreno,REVISIÓN,-,-
+453,2026-05-12 00:00:00,12:00:00,16:00:00,finalizada,165,659745423,dra. cristina moreno,REVISIÓN,-,"REV RET, ROTO ESSIX INF, IMPRESION"
+452,2026-05-12 00:00:00,11:15:00,13:15:00,finalizada,166,601158566,dra. cristina moreno,REVISIÓN,-,-
+451,2026-05-12 00:00:00,11:00:00,13:00:00,finalizada,9,625461704,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+450,2026-05-11 00:00:00,19:15:00,12:00:00,finalizada,50,651738221,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,Revi metalicos
+449,2026-05-11 00:00:00,18:30:00,16:30:00,confirmada,112,692168577,alicia gonzález moreno,-,-,hacer ret ling
+448,2026-05-11 00:00:00,17:30:00,19:45:00,sala de espera,21,669340896,dra. cristina moreno,REVISIÓN,-,-
+447,2026-05-11 00:00:00,17:00:00,19:00:00,finalizada,34,620751543,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,rev OF
+446,2026-05-11 00:00:00,16:30:00,18:30:00,finalizada,10,667462548,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,rev OM
+445,2026-05-11 00:00:00,16:15:00,17:30:00,finalizada,146,608519908,dra. cristina moreno,REVISIÓN,-,-
+444,2026-05-11 00:00:00,16:00:00,17:00:00,finalizada,146,608519908,alicia gonzález moreno,HIGIENE DENTAL,-,-
+443,2026-05-11 00:00:00,13:00:00,16:30:00,finalizada,52,676150659,dra. cristina moreno,-,REVISIÓN,REV INV
+442,2026-05-11 00:00:00,12:30:00,16:30:00,finalizada,104,696793806,dra. cristina moreno,"OBTURACION SIMPLE (44), OBTURACION SIMPLE (46), OBTURACION SIMPLE (26)",OBTURACIÓN,-
+441,2026-05-11 00:00:00,12:00:00,14:30:00,finalizada,153,692721793,dra. cristina moreno,HIGIENE DENTAL,REVISIÓN,REVISION CARIES
+440,2026-05-08 00:00:00,11:30:00,13:45:00,finalizada,153,692721793,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+439,2026-05-08 00:00:00,10:30:00,12:45:00,finalizada,20,691496248,dra. cristina moreno,-,-,"revisar reco, sigue con molestias y hablar del tto de INVISA"
+438,2026-05-08 00:00:00,10:00:00,19:30:00,confirmada,32,600950847,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,Revi ortodoncia
+437,2026-05-06 00:00:00,18:30:00,18:30:00,confirmada,124,694428160,dra. cristina moreno,REVISIÓN,-,Rev ret
+436,2026-05-06 00:00:00,16:15:00,18:14:00,confirmada,47,605131529,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,Revi ortodoncia
+435,2026-05-06 00:00:00,16:00:00,17:45:00,confirmada,61,626091681,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+434,2026-05-05 00:00:00,19:00:00,17:30:00,confirmada,144,647298496,dra. cristina moreno,-,REVISIÓN,"rev ret, quiere hacer carilla"
+433,2026-05-05 00:00:00,18:30:00,17:15:00,confirmada,144,647298496,alicia gonzález moreno,HIGIENE DENTAL,-,-
+432,2026-05-05 00:00:00,18:00:00,17:00:00,finalizada,64,627534664,dra. cristina moreno,REVISIÓN,REVISIÓN,Rev ret. Quiere hacer una carilla
+431,2026-05-05 00:00:00,17:45:00,16:30:00,finalizada,75,693652758,dra. cristina moreno,REVISIÓN,REVISIÓN,rev inv
+430,2026-05-05 00:00:00,17:00:00,15:45:00,sala de espera,143,678870742,dra. cristina moreno,REVISIÓN,-,-
+429,2026-05-05 00:00:00,16:30:00,13:15:00,finalizada,113,615587444,dra. cristina moreno,ORTODONCIA CON ALINEADORES LITE,-,colocar ataches y alineadores
+428,2026-05-05 00:00:00,16:30:00,12:30:00,confirmada,148,601114305,dra. cristina moreno,REVISIÓN,-,Rev conservadora
+427,2026-05-05 00:00:00,16:00:00,12:00:00,finalizada,77,625998816,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+426,2026-05-05 00:00:00,15:30:00,14:15:00,finalizada,152,637876522,dra. cristina moreno,OBTURACION COMPUESTA (26o),-,Paciente de orto en ret. Acude con una obtutación caida
+425,2026-05-05 00:00:00,12:00:00,12:00:00,finalizada,154,626924900,dra. cristina moreno,-,-,-
+424,2026-05-04 00:00:00,19:15:00,11:30:00,finalizada,145,+34 717 12 08 52,dra. cristina moreno,-,-,"amigo de Cristina, Revision"
+423,2026-05-04 00:00:00,18:45:00,10:25:00,finalizada,141,696837806,dra. cristina moreno,-,-,-
+422,2026-05-04 00:00:00,18:30:00,10:00:00,confirmada,48,606038130,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,Hacer ret ling?????
+421,2026-05-04 00:00:00,17:45:00,18:30:00,confirmada,134,633783842,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,LP
+420,2026-05-04 00:00:00,17:00:00,17:30:00,finalizada,149,681217465,alicia gonzález moreno,REVISIÓN,-,DESPEGADA RET FIJA
+419,2026-05-04 00:00:00,16:30:00,16:15:00,finalizada,139,630942372,alicia gonzález moreno,-,-,"Pulir essix, le roza"
+418,2026-05-04 00:00:00,15:30:00,19:15:00,finalizada,151,645809800,dra. cristina moreno,-,-,-
+417,2026-05-04 00:00:00,12:45:00,19:00:00,confirmada,19,679752879,alicia gonzález moreno,-,-,caido bk
+416,2026-05-04 00:00:00,12:30:00,18:45:00,sala de espera,11,645809800,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+415,2026-05-04 00:00:00,12:00:00,18:30:00,confirmada,51,663624547,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,-
+414,2026-05-04 00:00:00,11:30:00,18:00:00,confirmada,112,692168577,dra. cristina moreno,REVISIÓN,REVISIÓN,revisar essix y despegada ret
+413,2026-05-04 00:00:00,11:15:00,18:00:00,finalizada,140,653661907,alicia gonzález moreno,-,HIGIENE,-
+412,2026-05-04 00:00:00,11:00:00,17:30:00,finalizada,140,653661907,dra. cristina moreno,REVISIÓN,REVISIÓN,-
+411,2026-04-30 00:00:00,18:00:00,16:30:00,confirmada,135,636088238,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+410,2026-04-30 00:00:00,13:30:00,13:30:00,finalizada,142,650244976,dra. cristina moreno,REVISIÓN,-,-
+409,2026-04-30 00:00:00,12:30:00,13:00:00,finalizada,110,658911179,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+408,2026-04-29 00:00:00,16:00:00,12:30:00,finalizada,110,658911179,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+407,2026-04-28 00:00:00,19:00:00,12:00:00,finalizada,141,696837806,dra. cristina moreno,REVISIÓN,-,-
+406,2026-04-28 00:00:00,18:30:00,18:30:00,confirmada,67,689050268,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,colocar ataches + ipr
+405,2026-04-28 00:00:00,18:15:00,17:45:00,finalizada,39,660538723,dra. cristina moreno,CORONA DE ZIRCONIO (15),OBTURACIÓN,col corona 15+ reco
+404,2026-04-28 00:00:00,18:00:00,17:00:00,confirmada,130,679770329,dra. cristina moreno,-,REVISIÓN,"Rev OM, con presupuesto sin cerrar, paga mensualidades de 70;00 €"
+403,2026-04-28 00:00:00,17:00:00,16:30:00,finalizada,129,609777003,dra. cristina moreno,REVISIÓN,REVISIÓN,"rev ret ,pedir DNI"
+402,2026-04-28 00:00:00,16:30:00,16:00:00,no vino,59,677039195,dra. cristina moreno,-,REVISIÓN,rev OM
+401,2026-04-28 00:00:00,15:30:00,12:30:00,finalizada,139,630942372,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,-,-
+400,2026-04-28 00:00:00,15:00:00,12:00:00,finalizada,143,678870742,dra. cristina moreno,REVISIÓN,-,-
+399,2026-04-28 00:00:00,13:30:00,17:15:00,finalizada,139,630942372,dra. cristina moreno,-,-,IMP ESSIX INF
+398,2026-04-28 00:00:00,12:00:00,19:30:00,no vino,21,669340896,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,REVISION OF
+397,2026-04-27 00:00:00,19:30:00,19:00:00,confirmada,137,676883632,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+396,2026-04-27 00:00:00,19:15:00,18:15:00,finalizada,15,699843185,dra. cristina moreno,-,OBTURACIÓN,hacer aletas y reco?
+395,2026-04-27 00:00:00,18:30:00,17:30:00,no vino,132,695692686,dra. cristina moreno,PRIMERA VISITA,REVISIÓN,"1ª visita para orto, hija de antigua paciente"
+394,2026-04-27 00:00:00,17:30:00,17:00:00,finalizada,56,636986482,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+393,2026-04-27 00:00:00,17:15:00,16:30:00,finalizada,115,619537299,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+392,2026-04-27 00:00:00,16:30:00,16:15:00,finalizada,104,696793806,dra. cristina moreno,-,OBTURACIÓN,-
+391,2026-04-27 00:00:00,12:00:00,19:45:00,finalizada,84,653661907,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,rev OF
+390,2026-04-27 00:00:00,11:30:00,19:15:00,confirmada,139,630942372,dra. cristina moreno,REVISIÓN,REVISIÓN,Rev ret. Quiere cambiar ret fijo inf
+389,2026-04-27 00:00:00,11:00:00,18:30:00,confirmada,134,633783842,dra. cristina moreno,REVISIÓN,-,REV RET
+388,2026-04-24 00:00:00,13:30:00,18:00:00,confirmada,44,689057608,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,-,-
+387,2026-04-24 00:00:00,11:30:00,17:15:00,confirmada,18,610458803,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,-,REV OF. 20x20??
+386,2026-04-24 00:00:00,10:30:00,16:45:00,confirmada,65,628664091,dra. cristina moreno,-,REVISIÓN,REV RET
+385,2026-04-23 00:00:00,16:30:00,12:00:00,finalizada,133,601367891,dra. cristina moreno,-,REVISIÓN,rev ret y ver para hacer blanqueamiento
+384,2026-04-23 00:00:00,16:00:00,11:30:00,finalizada,125,69967999,dra. cristina moreno,-,REVISIÓN,rev ret
+383,2026-04-21 00:00:00,19:30:00,13:30:00,finalizada,138,696218201,dra. cristina moreno,-,REVISIÓN,Despegado ret fijo inf
+382,2026-04-21 00:00:00,19:20:00,12:45:00,finalizada,96,638703587,dra. cristina moreno,-,REVISIÓN,rev blanq
+381,2026-04-21 00:00:00,19:00:00,12:00:00,finalizada,136,606437989,dra. cristina moreno,-,REVISIÓN,-
+380,2026-04-21 00:00:00,18:15:00,11:30:00,finalizada,136,606437989,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,Pedir correo
+379,2026-04-21 00:00:00,18:00:00,10:45:00,finalizada,41,680876601,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,COL REFINAMIENTO INVISA CON ATTACHMENT
+378,2026-04-21 00:00:00,18:00:00,10:00:00,finalizada,73,685406891,dra. cristina moreno,-,-,Caido atache
+377,2026-04-21 00:00:00,17:30:00,18:30:00,finalizada,19,679752879,alicia gonzález moreno,-,-,despegado braket
+376,2026-04-21 00:00:00,17:00:00,17:15:00,finalizada,9,625461704,alicia gonzález moreno,-,-,despegado brak
+375,2026-04-21 00:00:00,16:30:00,19:00:00,finalizada,114,607407832,dra. cristina moreno,-,OBTURACIÓN,reco 26
+374,2026-04-21 00:00:00,15:45:00,18:30:00,finalizada,73,685406891,dra. cristina moreno,-,REVISIÓN,rev blanq
+373,2026-04-21 00:00:00,15:00:00,17:45:00,sala de espera,35,51461046,dra. cristina moreno,-,REVISIÓN,REV OM
+372,2026-04-21 00:00:00,12:00:00,17:29:00,finalizada,63,609127439,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,REV OM
+371,2026-04-20 00:00:00,19:15:00,17:00:00,confirmada,19,679752879,alicia gonzález moreno,-,REVISIÓN,despegado brak
+370,2026-04-20 00:00:00,18:45:00,16:45:00,finalizada,71,696218201,dra. cristina moreno,ORTODONCIA CON ALINEADORES- UNA ARCADA,-,colocar el n5
+369,2026-04-20 00:00:00,18:30:00,16:30:00,finalizada,104,696793806,dra. cristina moreno,-,REVISIÓN,COL ESSIX +  2 RECOS
+368,2026-04-20 00:00:00,18:00:00,12:45:00,finalizada,67,689050268,dra. cristina moreno,-,REVISIÓN,comentar presupuesto
+367,2026-04-20 00:00:00,17:30:00,12:45:00,finalizada,120,626340562,alicia gonzález moreno,-,HIGIENE,-
+366,2026-04-20 00:00:00,17:15:00,12:15:00,finalizada,120,626340562,dra. cristina moreno,-,REVISIÓN,COL ESSIX comentar PANO
+365,2026-04-20 00:00:00,16:45:00,19:15:00,confirmada,117,681165752,alicia gonzález moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,Entregar Essix
+364,2026-04-20 00:00:00,16:15:00,19:15:00,confirmada,31,651663790,dra. cristina moreno,-,REVISIÓN,VER SIMULACION. Comentar estudio
+363,2026-04-20 00:00:00,16:00:00,18:45:00,finalizada,39,660538723,dra. cristina moreno,OBTURACION COMPUESTA (23d),OBTURACIÓN,-
+362,2026-04-20 00:00:00,15:30:00,18:00:00,finalizada,46,669582870,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+361,2026-04-20 00:00:00,11:45:00,17:30:00,finalizada,60,609642197,dra. cristina moreno,-,REVISIÓN,col essix sin coste
+360,2026-04-20 00:00:00,11:30:00,17:00:00,finalizada,28,617387518,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+359,2026-04-20 00:00:00,11:00:00,14:30:00,finalizada,82,607407833,dra. cristina moreno,-,REVISIÓN,Revi essix y retocar recos
+358,2026-04-17 00:00:00,10:00:00,12:30:00,finalizada,111,601273410,dra. cristina moreno,-,REVISIÓN,REV RET
+357,2026-04-17 00:00:00,09:30:00,12:00:00,finalizada,113,615587444,alicia gonzález moreno,-,HIGIENE,-
+356,2026-04-14 00:00:00,19:50:00,11:30:00,finalizada,33,629608351,dra. cristina moreno,-,REVISIÓN,quitar puntos y rev OF
+355,2026-04-14 00:00:00,19:10:00,12:30:00,finalizada,44,689057608,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,-
+354,2026-04-14 00:00:00,18:30:00,11:30:00,finalizada,128,646207118,dra. cristina moreno,HIGIENE DENTAL,REVISIÓN,REV RET
+353,2026-04-14 00:00:00,18:15:00,11:00:00,finalizada,27,649151125,dra. cristina moreno,RETENEDOR FIJO,-,HIGIENE PREVIA
+352,2026-04-14 00:00:00,18:00:00,10:30:00,finalizada,27,649151125,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,"HIGIENE + FIJA INFERIOR
+recordar traer aparatos**"
+351,2026-04-14 00:00:00,17:30:00,10:00:00,finalizada,48,606038130,dra. cristina moreno,-,REVISIÓN,Colocar essix sup para blanqueamiento e inferior activado
+350,2026-04-14 00:00:00,17:15:00,19:00:00,sin confirmar,21,669340896,alicia gonzález moreno,-,REVISIÓN,despegado
+349,2026-04-14 00:00:00,17:00:00,18:30:00,finalizada,9,625461704,alicia gonzález moreno,-,REVISIÓN,Despegado braket
+348,2026-04-14 00:00:00,16:30:00,20:00:00,confirmada,82,607407833,dra. cristina moreno,-,REVISIÓN,COL ESSIX SUP INF
+347,2026-04-14 00:00:00,16:00:00,19:45:00,confirmada,114,607407832,alicia gonzález moreno,-,HIGIENE,-
+346,2026-04-14 00:00:00,15:45:00,19:15:00,confirmada,114,607407832,dra. cristina moreno,-,REVISIÓN,-
+345,2026-04-14 00:00:00,13:00:00,19:05:00,confirmada,51,663624547,alicia gonzález moreno,-,REVISIÓN,despegado tubo
+344,2026-04-14 00:00:00,11:30:00,18:45:00,sin confirmar,50,651738221,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+343,2026-04-13 00:00:00,19:15:00,18:30:00,confirmada,9,625461704,dra. cristina moreno,-,REVISIÓN,despegado braket
+342,2026-04-13 00:00:00,18:00:00,17:00:00,confirmada,67,689050268,dra. cristina moreno,-,MEDIDAS PARA ESTUDIO,-
+341,2026-04-13 00:00:00,17:30:00,16:30:00,sala de espera,113,615587444,dra. cristina moreno,-,REVISIÓN,COMENTAR ESTUDIO
+340,2026-04-13 00:00:00,17:00:00,12:45:00,confirmada,120,626340562,dra. cristina moreno,-,REVISIÓN,ROTO ESSIX
+339,2026-04-13 00:00:00,16:45:00,11:50:00,finalizada,121,653856219,dra. cristina moreno,-,OBTURACIÓN,DOS RECOS ENDODONCIADAS
+338,2026-04-13 00:00:00,16:30:00,19:45:00,finalizada,108,649355436,dra. cristina moreno,PRIMERA VISITA,REVISIÓN,rev ret
+337,2026-04-13 00:00:00,15:45:00,19:45:00,confirmada,32,600950847,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,-
+336,2026-04-13 00:00:00,12:00:00,19:15:00,confirmada,85,605131529,dra. cristina moreno,REVISIÓN,REVISIÓN,rev ret
+335,2026-04-10 00:00:00,10:00:00,19:00:00,confirmada,47,605131529,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,rev om
+334,2026-04-07 00:00:00,19:00:00,18:45:00,sala de espera,38,652034661,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,rev inv
+333,2026-04-07 00:00:00,18:30:00,18:15:00,sala de espera,117,681165752,dra. cristina moreno,-,REVISIÓN,rev ret
+332,2026-04-07 00:00:00,18:00:00,18:00:00,finalizada,60,609642197,dra. cristina moreno,-,REVISIÓN,REV RET. QUIERE INFORMACION SOBRE RECORTE DE ENCIAS
+331,2026-04-07 00:00:00,17:45:00,17:30:00,sala de espera,75,693652758,dra. cristina moreno,-,REVISIÓN,COL REFINAMIENTO INVISA
+330,2026-04-07 00:00:00,17:00:00,17:00:00,sala de espera,39,660538723,dra. cristina moreno,-,OBTURACIÓN,obt o corona
+329,2026-04-07 00:00:00,16:30:00,16:15:00,sala de espera,104,696793806,dra. cristina moreno,-,REVISIÓN,REV RET
+328,2026-04-07 00:00:00,12:00:00,14:00:00,finalizada,100,675552042,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,col essix sup
+327,2026-04-07 00:00:00,11:00:00,13:45:00,confirmada,126,611153252,dra. cristina moreno,REVISIÓN,-,-
+326,2026-04-06 00:00:00,19:30:00,13:15:00,confirmada,122,660780742,dra. cristina moreno,REVISIÓN,-,rota reco incisivo
+325,2026-04-06 00:00:00,19:10:00,13:00:00,confirmada,42,608871960,dra. cristina moreno,-,REVISIÓN,col  placa Hawley reparada
+324,2026-04-06 00:00:00,19:00:00,13:00:00,finalizada,4,653812211,dra. cristina moreno,BLANQUEAMIENTO CLINICO (18),BLANQUEAMIENTO,-
+323,2026-04-06 00:00:00,18:30:00,12:00:00,finalizada,33,629608351,dra. cristina moreno,EXTRACCIÓN DE CORDAL SEMI-INCLUIDO (48),EXTRACCION,Exo cordal
+322,2026-04-06 00:00:00,18:00:00,15:00:00,finalizada,81,636508602,dra. cristina moreno,OBTURACION COMPUESTA (26d),OBTURACIÓN,RECO 26
+321,2026-04-06 00:00:00,17:45:00,13:30:00,confirmada,119,646333581,dra. cristina moreno,-,REVISIÓN,REV RET
+320,2026-04-06 00:00:00,17:30:00,13:00:00,finalizada,96,638703587,dra. cristina moreno,EXTRA BLANQUEAMIENTO HOME,BLANQUEAMIENTO,-
+319,2026-04-06 00:00:00,17:00:00,12:30:00,finalizada,105,629352076,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,col essix sup
+318,2026-04-06 00:00:00,16:30:00,12:15:00,finalizada,112,692168577,dra. cristina moreno,-,REVISIÓN,col essix sup
+317,2026-04-06 00:00:00,16:00:00,12:00:00,confirmada,118,617881379,dra. cristina moreno,-,REVISIÓN,REV RET
+316,2026-04-06 00:00:00,13:30:00,10:30:00,finalizada,82,607407833,dra. cristina moreno,"CARILLA DE COMPOSITE (12,22)",REVISIÓN,quitar ret sup y carillas composite 12 y 22
+315,2026-04-06 00:00:00,12:45:00,19:00:00,confirmada,106,6158878718,alicia gonzález moreno,-,HIGIENE,QUITAR RET + HIG
+314,2026-04-06 00:00:00,12:00:00,19:45:00,finalizada,31,651663790,dra. cristina moreno,-,REVISIÓN,ESCANEADO
+313,2026-04-06 00:00:00,11:30:00,19:15:00,finalizada,100,675552042,dra. cristina moreno,-,REVISIÓN,roto essix
+312,2026-04-06 00:00:00,11:00:00,19:00:00,finalizada,34,620751543,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+311,2026-04-01 00:00:00,17:00:00,18:30:00,finalizada,106,6158878718,dra. cristina moreno,-,REVISIÓN,RETENEDOR FIJO
+310,2026-04-01 00:00:00,16:30:00,18:15:00,finalizada,20,691496248,dra. cristina moreno,-,REVISIÓN,molestias reco (rehacer??)
+309,2026-03-31 00:00:00,18:00:00,17:30:00,finalizada,109,609890287,dra. cristina moreno,-,MEDIDAS PARA ESTUDIO,ESCANEADO Y FOTOS
+308,2026-03-31 00:00:00,17:30:00,17:00:00,finalizada,21,669340896,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+307,2026-03-31 00:00:00,17:00:00,16:30:00,finalizada,115,619537299,dra. cristina moreno,-,REVISIÓN,rev OF con canino de leche y hecha exo de 23 incluido
+306,2026-03-31 00:00:00,16:00:00,14:15:00,finalizada,56,636986482,dra. cristina moreno,-,REVISIÓN,DESPEGADOS BRAQUETS
+305,2026-03-31 00:00:00,13:45:00,13:30:00,finalizada,112,692168577,alicia gonzález moreno,-,REVISIÓN,ROTOS ESSIX
+304,2026-03-31 00:00:00,13:15:00,13:15:00,finalizada,19,679752879,dra. cristina moreno,-,REVISIÓN,DESPEGADO TUBO
+303,2026-03-31 00:00:00,12:30:00,13:00:00,finalizada,18,610458803,dra. cristina moreno,-,REVISIÓN,despegados brakets
+302,2026-03-31 00:00:00,12:00:00,12:30:00,finalizada,90,643198876,dra. cristina moreno,HIGIENE DENTAL,HIGIENE,limpieza
+301,2026-03-31 00:00:00,11:30:00,19:15:00,finalizada,106,6158878718,dra. cristina moreno,-,REVISIÓN,1ª visita para orto
+300,2026-03-31 00:00:00,11:00:00,19:00:00,finalizada,103,629608351,dra. cristina moreno,PRIMERA VISITA,REVISIÓN,1ª visita con caries diagnosticadas por Adeslas (madre de Lara Rdguez
+299,2026-03-30 00:00:00,18:00:00,18:30:00,finalizada,33,629608351,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,OBTURACIÓN,rev OF+ reco ver si las exos de 8s se pueden hacer en SCS
+298,2026-03-30 00:00:00,17:30:00,17:45:00,finalizada,55,611416006,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+297,2026-03-30 00:00:00,17:15:00,18:00:00,finalizada,11,645809800,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+296,2026-03-30 00:00:00,17:00:00,17:30:00,finalizada,102,616459601,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+295,2026-03-30 00:00:00,16:30:00,17:00:00,finalizada,102,616459601,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+294,2026-03-30 00:00:00,16:00:00,16:30:00,finalizada,26,699291158,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,REV INV
+293,2026-03-30 00:00:00,15:30:00,13:30:00,finalizada,67,689050268,dra. cristina moreno,-,REVISIÓN,molestias essix inf
+292,2026-03-30 00:00:00,13:00:00,13:00:00,finalizada,59,677039195,dra. cristina moreno,-,REVISIÓN,REV OM. PACIENTE AMIGO DE SUSANA SIN PRESUPUESTO
+291,2026-03-30 00:00:00,12:30:00,12:30:00,finalizada,105,629352076,dra. cristina moreno,-,REVISIÓN,ROTO ESSIX
+290,2026-03-30 00:00:00,11:30:00,12:00:00,finalizada,82,607407833,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+289,2026-03-25 00:00:00,16:00:00,11:29:00,finalizada,113,615587444,dra. cristina moreno,ESTUDIO DE ORTODONCIA,-,1ºVISITA ORTO
+288,2026-03-24 00:00:00,19:15:00,11:15:00,finalizada,42,608871960,alicia gonzález moreno,-,REVISIÓN,AJUSTAR RET
+287,2026-03-24 00:00:00,18:30:00,19:45:00,finalizada,73,685406891,dra. cristina moreno,EXTRA BLANQUEAMIENTO HOME,BLANQUEAMIENTO,-
+286,2026-03-24 00:00:00,18:00:00,19:30:00,finalizada,51,663624547,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,rev OF
+285,2026-03-24 00:00:00,17:00:00,19:00:00,finalizada,99,-,dra. cristina moreno,REVISIÓN,REVISIÓN,Hablar invisa
+284,2026-03-24 00:00:00,16:30:00,18:45:00,finalizada,9,625461704,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+283,2026-03-24 00:00:00,16:00:00,18:00:00,finalizada,79,679403050,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+282,2026-03-24 00:00:00,15:30:00,18:15:00,finalizada,79,679403050,dra. cristina moreno,"HIGIENE DENTAL, OBTURACION COMPUESTA (24m, 25d)",OBTURACIÓN,-
+281,2026-03-24 00:00:00,13:45:00,16:45:00,finalizada,83,629964185,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,entegar essix superior
+280,2026-03-24 00:00:00,13:15:00,16:30:00,no vino,62,669823835,dra. cristina moreno,-,REVISIÓN,"REV RET. NO ESTA CONTENTA CON EL RESULTADO FINAL, VEN LOS DIENTES EN ABANICO"
+279,2026-03-24 00:00:00,12:00:00,13:00:00,finalizada,7,660114673,dra. cristina moreno,OBTURACION COMPUESTA (14d),-,-
+278,2026-03-23 00:00:00,19:00:00,12:00:00,finalizada,4,653812211,alicia gonzález moreno,-,BLANQUEAMIENTO,-
+277,2026-03-23 00:00:00,18:15:00,19:00:00,confirmada,31,651663790,alicia gonzález moreno,-,MEDIDAS PARA ESTUDIO,IMP EST + FOTOS
+276,2026-03-23 00:00:00,17:45:00,16:30:00,finalizada,19,679752879,dra. cristina moreno,-,REVISIÓN,clavado arco
+275,2026-03-23 00:00:00,17:30:00,16:15:00,finalizada,96,638703587,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+274,2026-03-23 00:00:00,17:15:00,11:45:00,finalizada,95,659958450,dra. cristina moreno,REVISIÓN,REVISIÓN,rev ret
+273,2026-03-23 00:00:00,17:00:00,11:30:00,finalizada,95,659958450,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+272,2026-03-23 00:00:00,16:30:00,12:45:00,finalizada,7,660114673,dra. cristina moreno,-,OBTURACIÓN,RECOS+ COL ESSIX
+271,2026-03-23 00:00:00,16:00:00,11:45:00,confirmada,94,684118919,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,-,col essix sup
+270,2026-03-23 00:00:00,15:30:00,11:30:00,confirmada,98,646691934,dra. cristina moreno,-,OBTURACIÓN,Fracturada muela
+269,2026-03-23 00:00:00,12:30:00,10:45:00,finalizada,42,608871960,dra. cristina moreno,REPARACIÓN APARATO ORTODONCIA,REVISIÓN,"ajustar OM, lo nota"
+268,2026-03-23 00:00:00,12:00:00,10:15:00,finalizada,4,653812211,dra. cristina moreno,REVISIÓN,-,rev blanq 21
+267,2026-03-23 00:00:00,11:30:00,10:30:00,finalizada,72,675410360,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+266,2026-03-20 00:00:00,13:30:00,16:45:00,sin confirmar,73,685406891,alicia gonzález moreno,-,REVISIÓN,IMP INV QUITAR ATACHES
+265,2026-03-20 00:00:00,11:30:00,18:45:00,finalizada,86,6087784364,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+264,2026-03-20 00:00:00,11:00:00,18:30:00,confirmada,37,696148297,dra. cristina moreno,OBTURACION COMPUESTA (26m),OBTURACIÓN,obt 26m
+263,2026-03-20 00:00:00,10:10:00,18:00:00,confirmada,37,696148297,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+262,2026-03-20 00:00:00,09:30:00,17:30:00,finalizada,83,629964185,dra. cristina moreno,REVISIÓN,REVISIÓN,REVISION DE RET CON MOLESTIAS ATM
+261,2026-03-19 00:00:00,18:00:00,17:00:00,finalizada,56,636986482,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+260,2026-03-18 00:00:00,17:00:00,17:00:00,finalizada,57,636986482,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,REV OM
+259,2026-03-18 00:00:00,16:00:00,16:30:00,finalizada,94,684118919,dra. cristina moreno,-,REVISIÓN,REV RET
+258,2026-03-17 00:00:00,19:00:00,16:15:00,finalizada,89,696126322,dra. cristina moreno,REVISIÓN,REVISIÓN,rev ret
+257,2026-03-17 00:00:00,18:45:00,16:00:00,cancelada,90,643198876,dra. cristina moreno,HIGIENE DENTAL,HIGIENE,-
+256,2026-03-17 00:00:00,18:30:00,15:30:00,finalizada,20,691496248,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,Llama para ver como continuar tratamiento Invisa y por dolor en la reco del 26
+255,2026-03-17 00:00:00,18:00:00,19:30:00,cancelada,39,660538723,dra. cristina moreno,-,OBTURACIÓN,-
+254,2026-03-17 00:00:00,17:30:00,18:30:00,finalizada,29,686559351,dra. cristina moreno,OBTURACION COMPUESTA (26d),OBTURACIÓN,reco 26
+253,2026-03-17 00:00:00,17:30:00,18:00:00,finalizada,54,686198126,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+252,2026-03-17 00:00:00,17:00:00,17:30:00,finalizada,93,601123342,dra. cristina moreno,REVISIÓN,REVISIÓN,-
+251,2026-03-17 00:00:00,16:00:00,17:30:00,cancelada,53,686198126,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+250,2026-03-17 00:00:00,13:00:00,17:15:00,confirmada,54,686198126,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET. VER PANO
+249,2026-03-17 00:00:00,12:30:00,17:00:00,confirmada,18,610458803,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,DESPEGADO TUBO
+248,2026-03-17 00:00:00,12:00:00,16:30:00,finalizada,52,676150659,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,REV INV
+247,2026-03-17 00:00:00,11:30:00,13:30:00,finalizada,92,690823347,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+246,2026-03-16 00:00:00,17:45:00,12:45:00,finalizada,91,678865202,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,COL ESSIX SUP
+245,2026-03-16 00:00:00,17:00:00,12:15:00,finalizada,45,667976742,dra. cristina moreno,OBTURACION COMPUESTA (24d),OBTURACIÓN,reco 24
+244,2026-03-16 00:00:00,16:30:00,11:30:00,finalizada,45,667976742,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+243,2026-03-16 00:00:00,16:00:00,13:15:00,finalizada,81,636508602,dra. cristina moreno,-,REVISIÓN,COL ESSIX INF
+242,2026-03-16 00:00:00,15:30:00,12:15:00,finalizada,90,643198876,dra. cristina moreno,REVISIÓN,-,Retracción encía 43
+241,2026-03-16 00:00:00,12:00:00,11:45:00,finalizada,87,-,dra. cristina moreno,REVISIÓN,REVISIÓN,-
+240,2026-03-16 00:00:00,11:30:00,11:20:00,finalizada,91,678865202,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,ROTO ESSIX SUP
+239,2026-03-11 00:00:00,17:00:00,10:45:00,confirmada,41,680876601,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+238,2026-03-10 00:00:00,19:00:00,09:30:00,finalizada,46,669582870,dra. cristina moreno,-,REVISIÓN,COLOCAR ESSIX SUP-INF + FOTOS
+237,2026-03-10 00:00:00,18:30:00,17:30:00,confirmada,19,679752879,alicia gonzález moreno,-,-,"se le ha despegado un bk inferior
+(ha pasado mala noche le he dicho a la madre que puede darle ibuprofeno o paracetamol, pero que los primeros dias es normal)"
+236,2026-03-10 00:00:00,17:30:00,17:00:00,sin confirmar,76,669129211,alicia gonzález moreno,-,HIGIENE,-
+235,2026-03-10 00:00:00,17:00:00,19:45:00,confirmada,21,669340896,alicia gonzález moreno,-,REVISIÓN,despegado aparato
+234,2026-03-10 00:00:00,16:30:00,19:30:00,finalizada,84,653661907,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF ( solo tiene cementado sup de 14 a 24)
+233,2026-03-10 00:00:00,16:00:00,19:00:00,finalizada,50,651738221,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+232,2026-03-10 00:00:00,15:30:00,18:30:00,finalizada,79,679403050,dra. cristina moreno,-,REVISIÓN,REV RET. REVISAR CHIMENEA DE IMPLANTE
+231,2026-03-09 00:00:00,19:15:00,17:45:00,finalizada,19,679752879,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,COLOCAR OF
+230,2026-03-09 00:00:00,18:30:00,17:00:00,finalizada,51,663624547,dra. cristina moreno,-,-,Salido arco
+229,2026-03-09 00:00:00,18:00:00,16:45:00,finalizada,49,699009916,dra. cristina moreno,-,REVISIÓN,rev ret
+228,2026-03-09 00:00:00,17:15:00,16:30:00,finalizada,2,646862645,dra. cristina moreno,-,REVISIÓN,col essix  sup e inf
+227,2026-03-09 00:00:00,16:45:00,15:50:00,confirmada,25,646447627,dra. cristina moreno,-,REVISIÓN,REV BLANQ
+226,2026-03-09 00:00:00,16:30:00,13:15:00,finalizada,81,636508602,alicia gonzález moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,IMPRESION ROTO ESSIX INF
+225,2026-03-09 00:00:00,11:30:00,19:45:00,finalizada,32,600950847,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,-
+224,2026-03-09 00:00:00,11:00:00,19:15:00,finalizada,47,605131529,dra. cristina moreno,-,REVISIÓN,REV OM
+223,2026-03-06 00:00:00,13:00:00,18:59:00,finalizada,10,667462548,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,REV OM
+222,2026-03-06 00:00:00,12:30:00,18:30:00,finalizada,76,669129211,dra. cristina moreno,REVISIÓN,REVISIÓN,REV CARIES
+221,2026-03-06 00:00:00,11:30:00,18:00:00,finalizada,46,669582870,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,"ULTIMO ALINEADOR DE INV, POSIBLE HIG O RET LING"
+220,2026-03-06 00:00:00,11:00:00,17:30:00,finalizada,73,685406891,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,"REV INV.  Está con últimos alineadores. Arriba quiere cambiar carilla de 22, abajo se valoró en su día terminar espacio de molar con OF"
+219,2026-03-06 00:00:00,10:00:00,17:00:00,sin confirmar,78,653915152,dra. cristina moreno,-,OBTURACIÓN,OBTURACION 14D
+218,2026-03-06 00:00:00,09:30:00,16:30:00,finalizada,45,667976742,dra. cristina moreno,-,REVISIÓN,REV RET
+217,2026-03-05 00:00:00,18:00:00,13:30:00,finalizada,44,689057608,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,REVISION INV
+216,2026-03-05 00:00:00,17:00:00,12:45:00,finalizada,7,660114673,dra. cristina moreno,-,OBTURACIÓN,Obturación
+215,2026-03-03 00:00:00,18:30:00,11:45:00,finalizada,80,636443858,dra. cristina moreno,-,REVISIÓN,LLevó ortodoncia y quiere una nueva valoración
+214,2026-03-03 00:00:00,17:45:00,11:15:00,cancelada,8,942270188,dra. cristina moreno,REVISIÓN,OBTURACIÓN,cancela nos llamara otro dia
+213,2026-03-03 00:00:00,17:15:00,11:00:00,finalizada,5,647486772,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,COL ESSIX SUP
+212,2026-03-03 00:00:00,17:00:00,11:00:00,finalizada,42,608871960,dra. cristina moreno,-,REVISIÓN,Colocar placa hawley reparada (AV)
+211,2026-03-03 00:00:00,16:45:00,10:30:00,finalizada,41,680876601,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,-
+210,2026-03-03 00:00:00,16:30:00,10:00:00,finalizada,48,606038130,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,"Tiene férula de descarga arriba y último alineador abajo. Quiere hacer blanqueamiento al terminar por lo que habrá que hacer essix sup, el producto ya lo tiene.
+Vive en Madrid, por ajustar agendas"
+209,2026-03-03 00:00:00,15:45:00,19:30:00,confirmada,21,669340896,alicia gonzález moreno,-,REVISIÓN,despegado tubo
+208,2026-03-03 00:00:00,12:30:00,17:30:00,confirmada,40,601371429,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+207,2026-03-03 00:00:00,12:15:00,19:45:00,finalizada,21,669340896,alicia gonzález moreno,-,REVISIÓN,molestias arco
+206,2026-03-03 00:00:00,12:00:00,19:30:00,finalizada,51,663624547,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+205,2026-03-02 00:00:00,19:00:00,18:30:00,finalizada,33,629608351,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+204,2026-03-02 00:00:00,18:45:00,18:00:00,confirmada,39,660538723,dra. cristina moreno,-,REVISIÓN,"Paciente de conservadora, posible muela rota"
+203,2026-03-02 00:00:00,18:00:00,17:30:00,confirmada,39,660538723,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,Paciente de conservadora para HIG y rev posible muela rota
+202,2026-03-02 00:00:00,17:30:00,16:45:00,finalizada,2,646862645,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+201,2026-03-02 00:00:00,17:00:00,16:15:00,finalizada,75,693652758,dra. cristina moreno,REVISIÓN,REVISIÓN,Ha perdido el retenedor inferior
+200,2026-03-02 00:00:00,16:30:00,15:45:00,sin confirmar,3,600277141,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET. POSIBLE FERULA DE DESCARGA
+199,2026-03-02 00:00:00,14:00:00,13:00:00,confirmada,34,620751543,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+198,2026-03-02 00:00:00,12:00:00,12:30:00,finalizada,43,630146128,dra. cristina moreno,RETENEDOR FIJO,REVISIÓN,rota ret fija inf
+197,2026-03-02 00:00:00,11:30:00,19:30:00,cancelada,32,600950847,dra. cristina moreno,-,REVISIÓN,REV OF
+196,2026-03-02 00:00:00,11:00:00,19:45:00,sin confirmar,31,651663790,dra. cristina moreno,OBTURACION COMPUESTA,-,reco 16m VER PANO
+195,2026-02-27 00:00:00,12:00:00,19:14:00,finalizada,35,51461046,dra. cristina moreno,ORTODONCIA INTERCEPTIVA,REVISIÓN,COLOCAR OM reparado
+194,2026-02-27 00:00:00,11:00:00,19:00:00,finalizada,38,652034661,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,REV INV
+193,2026-02-27 00:00:00,10:30:00,18:44:00,finalizada,31,651663790,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,HIG+ RECO 16M
+192,2026-02-27 00:00:00,10:00:00,18:45:00,finalizada,71,696218201,dra. cristina moreno,ORTODONCIA CON ALINEADORES- UNA ARCADA,REVISIÓN,REFINAMIENTO INV. COL ATACHE EN 13
+191,2026-02-27 00:00:00,09:30:00,18:15:00,cancelada,30,665335693,dra. cristina moreno,RETENEDOR REMOVIBLE TIPO ESSIX,REVISIÓN,"REV RET. Anula la cita por enfermedad, llamará"
+190,2026-02-25 00:00:00,18:30:00,17:45:00,finalizada,29,686559351,dra. cristina moreno,-,REVISIÓN,HIG+ REV RET
+189,2026-02-25 00:00:00,18:00:00,17:30:00,finalizada,28,617387518,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+188,2026-02-24 00:00:00,19:45:00,17:15:00,finalizada,15,699843185,dra. cristina moreno,-,REVISIÓN,colocar essix sup
+187,2026-02-24 00:00:00,19:15:00,16:45:00,finalizada,37,696148297,dra. cristina moreno,REVISIÓN,REVISIÓN,REVISIÓN DE RET
+186,2026-02-24 00:00:00,19:00:00,16:30:00,finalizada,27,649151125,dra. cristina moreno,REVISIÓN,REVISIÓN,REV RET
+185,2026-02-24 00:00:00,18:50:00,16:00:00,finalizada,25,646447627,dra. cristina moreno,OBTURACION COMPUESTA (37om),OBTURACIÓN,RECO 37 M
+184,2026-02-24 00:00:00,18:30:00,14:30:00,finalizada,26,699291158,dra. cristina moreno,ORTODONCIA CON ALINEADORES FULL,REVISIÓN,REV INV
+183,2026-02-24 00:00:00,18:00:00,13:45:00,finalizada,74,942056179,dra. cristina moreno,REVISIÓN,REVISIÓN,MOLESTIAS CON RETENEDOR
+182,2026-02-24 00:00:00,16:30:00,11:30:00,sin confirmar,43,630146128,alicia gonzález moreno,RETENEDOR FIJO,REVISIÓN,molestias en el ret fijo
+181,2026-02-24 00:00:00,16:00:00,18:30:00,finalizada,24,651663790,alicia gonzález moreno,HIGIENE DENTAL,-,-
+180,2026-02-24 00:00:00,12:15:00,17:15:00,finalizada,23,651663790,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+179,2026-02-24 00:00:00,11:00:00,19:00:00,finalizada,21,669340896,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REV OF
+178,2026-02-23 00:00:00,19:30:00,18:30:00,finalizada,20,691496248,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,REV INV Y CARIES
+177,2026-02-23 00:00:00,19:15:00,17:45:00,finalizada,18,610458803,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,"REV OF,COLOCAR INF????"
+176,2026-02-23 00:00:00,19:00:00,17:45:00,finalizada,19,679752879,dra. cristina moreno,OBTURACION COMPUESTA (26o),OBTURACIÓN,-
+175,2026-02-23 00:00:00,18:45:00,16:30:00,finalizada,14,630581093,alicia gonzález moreno,HIGIENE DENTAL,HIGIENE,-
+174,2026-02-23 00:00:00,18:15:00,16:45:00,finalizada,13,630581093,dra. cristina moreno,"OBTURACION COMPUESTA (24d,25om)",-,-
+173,2026-02-23 00:00:00,18:00:00,11:45:00,finalizada,22,-,dra. cristina moreno,-,-,-
+172,2026-02-23 00:00:00,17:30:00,19:15:00,finalizada,11,645809800,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,REVISION OF
+171,2026-02-23 00:00:00,17:00:00,19:15:00,confirmada,17,605358412,dra. cristina moreno,PRIMERA VISITA,REVISIÓN,1V ORTODONCIA
+170,2026-02-23 00:00:00,16:00:00,18:45:00,finalizada,35,51461046,dra. cristina moreno,-,REVISIÓN,ROTO OM
+169,2026-02-23 00:00:00,15:45:00,18:30:00,finalizada,9,625461704,dra. cristina moreno,ORTODONCIA CON APARATOLOGÍA FIJA - BRACKETS,REVISIÓN,COLOCAR OF
+168,2026-02-23 00:00:00,13:30:00,17:30:00,finalizada,12,635063615,alicia gonzález moreno,"RETENEDOR REMOVIBLE TIPO ESSIX, HIGIENE DENTAL",HIGIENE,colocar s-v + HIGIENE
+167,2026-02-23 00:00:00,13:30:00,17:00:00,finalizada,15,699843185,dra. cristina moreno,OBTURACION COMPUESTA (12m),OBTURACIÓN,QUITAR APARATOS RECO 12 Y RET LING 2+2
+166,2026-02-23 00:00:00,13:00:00,13:00:00,finalizada,8,942270188,dra. cristina moreno,REVISIÓN,REVISIÓN,REV FERULA
+165,2026-02-23 00:00:00,12:30:00,12:15:00,finalizada,7,660114673,alicia gonzález moreno,-,HIGIENE,REVISIÓN + HIG
+164,2026-02-23 00:00:00,12:00:00,11:15:00,finalizada,5,647486772,dra. cristina moreno,REVISIÓN,REVISIÓN,-
+163,2026-02-23 00:00:00,11:00:00,11:15:00,finalizada,6,687023374,alicia gonzález moreno,-,HIGIENE,REVISIÓN CONSERVADORA E HIGIENE
+162,2026-02-20 00:00:00,14:30:00,10:15:00,finalizada,4,653812211,dra. cristina moreno,-,REVISIÓN,-
+161,2026-02-20 00:00:00,13:00:00,10:30:00,confirmada,1,635156729,dra. cristina moreno,HIGIENE DENTAL,REVISIÓN,-
+160,2026-02-20 00:00:00,12:30:00,11:00:00,sin confirmar,3,600277141,alicia gonzález moreno,-,REVISIÓN,-
+159,2026-02-20 00:00:00,12:15:00,,,,,,,,
+158,2026-02-20 00:00:00,12:00:00,,,,,,,,
+157,2026-02-20 00:00:00,11:30:00,,,,,,,,
+156,2026-02-20 00:00:00,09:30:00,,,,,,,,
+155,2026-02-19 00:00:00,18:15:00,,,,,,,,
+154,2026-02-17 00:00:00,19:15:00,,,,,,,,
+153,2026-02-17 00:00:00,19:00:00,,,,,,,,
+152,2026-02-17 00:00:00,18:30:00,,,,,,,,
+151,2026-02-17 00:00:00,18:00:00,,,,,,,,
+150,2026-02-17 00:00:00,17:30:00,,,,,,,,
+149,2026-02-17 00:00:00,17:00:00,,,,,,,,
+148,2026-02-17 00:00:00,16:30:00,,,,,,,,
+147,2026-02-17 00:00:00,16:00:00,,,,,,,,
+146,2026-02-17 00:00:00,13:45:00,,,,,,,,
+145,2026-02-17 00:00:00,13:15:00,,,,,,,,
+144,2026-02-17 00:00:00,13:00:00,,,,,,,,
+143,2026-02-17 00:00:00,12:30:00,,,,,,,,
+142,2026-02-17 00:00:00,12:00:00,,,,,,,,
+141,2026-02-16 00:00:00,19:00:00,,,,,,,,
+140,2026-02-16 00:00:00,18:30:00,,,,,,,,
+139,2026-02-16 00:00:00,17:45:00,,,,,,,,
+138,2026-02-16 00:00:00,17:30:00,,,,,,,,
+137,2026-02-16 00:00:00,17:30:00,,,,,,,,
+136,2026-02-16 00:00:00,17:00:00,,,,,,,,
+135,2026-02-16 00:00:00,16:30:00,,,,,,,,
+134,2026-02-16 00:00:00,16:00:00,,,,,,,,
+133,2026-02-16 00:00:00,13:00:00,,,,,,,,
+132,2026-02-16 00:00:00,12:30:00,,,,,,,,
+131,2026-02-16 00:00:00,12:00:00,,,,,,,,
+130,2026-02-16 00:00:00,11:30:00,,,,,,,,
+129,2026-02-16 00:00:00,11:00:00,,,,,,,,
+128,2026-02-13 00:00:00,11:00:00,,,,,,,,
+127,2026-02-10 00:00:00,19:30:00,,,,,,,,
+126,2026-02-10 00:00:00,19:00:00,,,,,,,,
+125,2026-02-10 00:00:00,18:00:00,,,,,,,,
+124,2026-02-10 00:00:00,17:30:00,,,,,,,,
+123,2026-02-10 00:00:00,17:00:00,,,,,,,,
+122,2026-02-10 00:00:00,16:30:00,,,,,,,,
+121,2026-02-10 00:00:00,16:00:00,,,,,,,,
+120,2026-02-10 00:00:00,12:15:00,,,,,,,,
+119,2026-02-10 00:00:00,11:00:00,,,,,,,,
+118,2026-02-09 00:00:00,18:30:00,,,,,,,,
+117,2026-02-09 00:00:00,16:15:00,,,,,,,,
+116,2026-02-09 00:00:00,16:00:00,,,,,,,,
+115,2026-02-09 00:00:00,11:30:00,,,,,,,,
+114,2026-02-09 00:00:00,11:00:00,,,,,,,,
+113,2026-02-06 00:00:00,12:00:00,,,,,,,,
+112,2026-02-06 00:00:00,11:30:00,,,,,,,,
+111,2026-02-06 00:00:00,11:00:00,,,,,,,,
+110,2026-02-06 00:00:00,10:30:00,,,,,,,,
+109,2026-02-06 00:00:00,10:00:00,,,,,,,,
+108,2026-02-06 00:00:00,10:00:00,,,,,,,,
+107,2026-02-04 00:00:00,16:00:00,,,,,,,,
+106,2026-02-03 00:00:00,18:30:00,,,,,,,,
+105,2026-02-03 00:00:00,18:00:00,,,,,,,,
+104,2026-02-03 00:00:00,17:30:00,,,,,,,,
+103,2026-02-03 00:00:00,17:00:00,,,,,,,,
+102,2026-02-03 00:00:00,16:30:00,,,,,,,,
+101,2026-02-03 00:00:00,16:30:00,,,,,,,,
+100,2026-02-03 00:00:00,16:15:00,,,,,,,,
+99,2026-02-03 00:00:00,16:00:00,,,,,,,,
+98,2026-02-03 00:00:00,15:30:00,,,,,,,,
+97,2026-02-03 00:00:00,15:00:00,,,,,,,,
+96,2026-02-02 00:00:00,18:45:00,,,,,,,,
+95,2026-02-02 00:00:00,18:00:00,,,,,,,,
+94,2026-02-02 00:00:00,17:30:00,,,,,,,,
+93,2026-02-02 00:00:00,17:15:00,,,,,,,,
+92,2026-02-02 00:00:00,17:00:00,,,,,,,,
+91,2026-02-02 00:00:00,17:00:00,,,,,,,,
+90,2026-02-02 00:00:00,16:30:00,,,,,,,,
+89,2026-02-02 00:00:00,16:00:00,,,,,,,,
+88,2026-02-02 00:00:00,13:00:00,,,,,,,,
+87,2026-02-02 00:00:00,12:15:00,,,,,,,,
+86,2026-02-02 00:00:00,11:30:00,,,,,,,,
+85,2026-02-02 00:00:00,11:00:00,,,,,,,,
+84,2026-01-30 00:00:00,13:00:00,,,,,,,,
+83,2026-01-30 00:00:00,12:00:00,,,,,,,,
+82,2026-01-30 00:00:00,11:30:00,,,,,,,,
+81,2026-01-30 00:00:00,11:00:00,,,,,,,,
+80,2026-01-30 00:00:00,10:15:00,,,,,,,,
+79,2026-01-30 00:00:00,09:00:00,,,,,,,,
+78,2026-01-28 00:00:00,17:00:00,,,,,,,,
+77,2026-01-28 00:00:00,16:30:00,,,,,,,,
+76,2026-01-27 00:00:00,19:30:00,,,,,,,,
+75,2026-01-27 00:00:00,19:00:00,,,,,,,,
+74,2026-01-27 00:00:00,18:30:00,,,,,,,,
+73,2026-01-27 00:00:00,18:00:00,,,,,,,,
+72,2026-01-27 00:00:00,17:00:00,,,,,,,,
+71,2026-01-27 00:00:00,16:45:00,,,,,,,,
+70,2026-01-27 00:00:00,16:30:00,,,,,,,,
+69,2026-01-27 00:00:00,16:15:00,,,,,,,,
+68,2026-01-27 00:00:00,15:35:00,,,,,,,,
+67,2026-01-27 00:00:00,13:00:00,,,,,,,,
+66,2026-01-26 00:00:00,19:15:00,,,,,,,,
+65,2026-01-26 00:00:00,19:00:00,,,,,,,,
+64,2026-01-26 00:00:00,18:30:00,,,,,,,,
+63,2026-01-26 00:00:00,18:00:00,,,,,,,,
+62,2026-01-26 00:00:00,17:30:00,,,,,,,,
+61,2026-01-26 00:00:00,17:00:00,,,,,,,,
+60,2026-01-26 00:00:00,16:30:00,,,,,,,,
+59,2026-01-26 00:00:00,16:00:00,,,,,,,,
+58,2026-01-23 00:00:00,13:00:00,,,,,,,,
+57,2026-01-23 00:00:00,12:00:00,,,,,,,,
+56,2026-01-23 00:00:00,11:15:00,,,,,,,,
+55,2026-01-23 00:00:00,11:00:00,,,,,,,,
+54,2026-01-23 00:00:00,10:30:00,,,,,,,,
+53,2026-01-23 00:00:00,10:30:00,,,,,,,,
+52,2026-01-23 00:00:00,10:00:00,,,,,,,,
+51,2026-01-23 00:00:00,09:30:00,,,,,,,,
+50,2026-01-21 00:00:00,19:15:00,,,,,,,,
+49,2026-01-21 00:00:00,17:00:00,,,,,,,,
+48,2026-01-20 00:00:00,19:30:00,,,,,,,,
+47,2026-01-20 00:00:00,19:00:00,,,,,,,,
+46,2026-01-20 00:00:00,18:00:00,,,,,,,,
+45,2026-01-20 00:00:00,17:30:00,,,,,,,,
+44,2026-01-20 00:00:00,17:00:00,,,,,,,,
+43,2026-01-20 00:00:00,16:30:00,,,,,,,,
+42,2026-01-20 00:00:00,16:00:00,,,,,,,,
+41,2026-01-20 00:00:00,15:30:00,,,,,,,,
+40,2026-01-20 00:00:00,12:30:00,,,,,,,,
+39,2026-01-20 00:00:00,12:00:00,,,,,,,,
+38,2026-01-19 00:00:00,19:00:00,,,,,,,,
+37,2026-01-19 00:00:00,19:00:00,,,,,,,,
+36,2026-01-19 00:00:00,18:45:00,,,,,,,,
+35,2026-01-19 00:00:00,18:30:00,,,,,,,,
+34,2026-01-19 00:00:00,18:29:00,,,,,,,,
+33,2026-01-19 00:00:00,18:15:00,,,,,,,,
+32,2026-01-19 00:00:00,18:00:00,,,,,,,,
+31,2026-01-19 00:00:00,17:30:00,,,,,,,,
+30,2026-01-19 00:00:00,17:00:00,,,,,,,,
+29,2026-01-19 00:00:00,17:00:00,,,,,,,,
+28,2026-01-19 00:00:00,16:30:00,,,,,,,,
+27,2026-01-19 00:00:00,16:15:00,,,,,,,,
+26,2026-01-19 00:00:00,15:30:00,,,,,,,,
+25,2026-01-19 00:00:00,14:00:00,,,,,,,,
+24,2026-01-19 00:00:00,13:30:00,,,,,,,,
+23,2026-01-16 00:00:00,11:00:00,,,,,,,,
+22,2026-01-14 00:00:00,17:30:00,,,,,,,,
+21,2026-01-14 00:00:00,17:00:00,,,,,,,,
+20,2026-01-13 00:00:00,18:30:00,,,,,,,,
+19,2026-01-13 00:00:00,18:00:00,,,,,,,,
+18,2026-01-13 00:00:00,17:00:00,,,,,,,,
+17,2026-01-13 00:00:00,17:00:00,,,,,,,,
+16,2026-01-13 00:00:00,16:00:00,,,,,,,,
+15,2026-01-13 00:00:00,16:00:00,,,,,,,,
+14,2026-01-13 00:00:00,11:00:00,,,,,,,,
+13,2026-01-12 00:00:00,18:45:00,,,,,,,,
+12,2026-01-12 00:00:00,18:45:00,,,,,,,,
+11,2026-01-12 00:00:00,18:30:00,,,,,,,,
+10,2026-01-12 00:00:00,18:00:00,,,,,,,,
+9,2026-01-12 00:00:00,17:00:00,,,,,,,,
+8,2026-01-12 00:00:00,16:00:00,,,,,,,,
+7,2026-01-09 00:00:00,12:45:00,,,,,,,,
+6,2026-01-09 00:00:00,12:00:00,,,,,,,,
+5,2026-01-09 00:00:00,11:00:00,,,,,,,,
+4,2026-01-09 00:00:00,11:00:00,,,,,,,,
+3,2026-01-09 00:00:00,10:00:00,,,,,,,,
+2,2026-01-07 00:00:00,10:00:00,,,,,,,,
+1,2026-01-02 00:00:00,10:45:00,,,,,,,,
